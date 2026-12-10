@@ -1,0 +1,8 @@
+{
+  "name": "Remix KaamConnect",
+  "description": "Local Job and Skill Matching Portal for Daily Wage Workers — Connecting Skills to Opportunities, One Job at a Time.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
